@@ -21,13 +21,13 @@ Welcome to the Makestagram wiki!
 ### App Design
 
 #### Objective
-[explain the goal of the app]
+Allow users to share photos
 
 #### Audience
-[who is this app targeting?]
+People with no life
 
 #### Experience
-[how will your users interact with this app?]
+As a self-conscious Makestagram user, I want to post photos where nobody can see them so I don't feel embarrassed.
 
 [Back to top ^](#)
 
@@ -36,49 +36,56 @@ Welcome to the Makestagram wiki!
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+* Home screen for timeline
+* Find friends screen that doesn't have any other users to show
+* Photo selection screen to post photos
+* Login/Signup screen to make or login to an account
+* Create username screen so users can identify you
 
 #### External services
-* [list which APIs or external services will your app use?]
+* Firebase
+* Kingfisher
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * PostImageCell for containing a photo
+  * PostHeaderCell for displaying username
+  * PostFooterCell for liking the photo and displaying post time
+  * FindFriendsCell for following and unfollowing a user
 * View Controllers
-  * [list all view controllers you will need]
+  * LoginViewController creates an account and moves to Create Username View Controller Scene
+  * CreateUsernameViewController creates a username then moves to the home screen
+  * HomeViewController displays all of the posts
+  * FindFriendsViewController lists other users to follow/unfollow
+  * MainTabBarController provides functionality to the tab bar
 * Other Classes
-  * [list any other classes you will need]
+  * Post class to structure a post
+  * User class to define a user
 
 #### Data models
-* [list all Firebase data models your app will need]
+* users
+* posts
+* postLikes
+* following
+* followers
+* timeline
 
 [Back to top ^](#)
 
 ---
 
 ### MVP Milestones
-[The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
+
 
 #### Week 1
 _planning your app_
-* [goals for the week]
+* Create user signup service and create main app views
 
 #### Week 2
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app]
+* Add photo posting functionality, liking, and photo storing
 
 #### Week 3
-* [goals for the week]
-
-#### Week 4
-* [goals for the week, should be finishing all core features]
-
-#### Week 5
-_starting the polish_
-* [goals for the week]
-
-#### Week 6
-_submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* Add following functionality and finish app
 
 [Back to top ^](#)
