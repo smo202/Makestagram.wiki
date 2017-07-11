@@ -78,11 +78,9 @@ As a self-conscious Makestagram user, I want to post photos where nobody can see
 
 
 #### Week 1
-_planning your app_
 * Create user signup service and create main app views
 
 #### Week 2
-_finishing a usable build_
 * Add photo posting functionality, liking, and photo storing
 
 #### Week 3
